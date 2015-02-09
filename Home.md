@@ -1,1 +1,1 @@
-Welcome to the 3dfsb wiki!
+The 3DFSB wiki can be found [here](https://github.com/tomvanbraeckel/3dfsb/blob/master/wiki/Index.md).
